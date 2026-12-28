@@ -525,7 +525,7 @@
 
             <!-- Newsletter Premium -->
             <div class="newsletter-modern">
-                <h3 style="font-size: 28px;">Join the inner circle</h3>
+                <h3 style="font-size: 28px;">Join the Outer circle</h3>
                 <p>Get early access to sales, new arrivals & exclusive rewards</p>
                 <form id="newsletterFormModern" class="newsletter-form">
                     <input type="email" id="newsEmail" placeholder="you@example.com" required>

@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="announcement"><span>THE NOVAMART EDIT</span> Thoughtful finds. Better everyday living. <a href="#products">Explore the collection <i class="fa-solid fa-arrow-right"></i></a></div>
+  <div class="announcement"><span>LIMITED-TIME OFFER</span> Get up to <strong>50% OFF</strong> on selected favourites. <a href="#offers">Shop the offer <i class="fa-solid fa-arrow-right"></i></a></div>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="#" aria-label="NovaMart home"><span class="brand-mark"><i class="fa-solid fa-n"></i></span><span>nova<span class="brand-light">mart.</span></span></a>
@@ -74,9 +74,9 @@
       </div>
     </section>
 
-    <section class="feature-banner wrap" id="offers">
-      <div class="feature-image"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1100&q=85" alt="Laptop on a clean modern desk"></div>
-      <div class="feature-copy"><div class="eyebrow"><span class="eyebrow-line"></span> THE SMARTER SETUP</div><h2>Make room for<br><em>better ideas.</em></h2><p>Thoughtful tech and useful essentials to help your everyday flow.</p><a href="#products" class="button button-light">Find your upgrade <i class="fa-solid fa-arrow-right"></i></a><span class="feature-index">THE NOVAMART EDIT / 02</span></div>
+    <section class="feature-banner offer-banner wrap" id="offers">
+      <div class="feature-image"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1100&q=85" alt="Laptop and everyday tech essentials featured in the NovaMart sale"></div>
+      <div class="feature-copy offer-copy"><div class="eyebrow"><span class="eyebrow-line"></span> THE NOVAMART MEGA OFFER</div><div class="offer-kicker">SELECTED FINDS · LIMITED-TIME DEAL</div><h2>Big finds.<br><em>Half the price.</em></h2><div class="offer-discount"><strong>50%</strong><span>OFF</span></div><p>Give your everyday a refresh. Enjoy up to 50% off selected tech, accessories and lifestyle favourites.</p><a href="#products" class="button button-light">Shop 50% off deals <i class="fa-solid fa-arrow-right"></i></a><span class="feature-index">SELECTED PRODUCTS · WHILE STOCKS LAST</span></div>
     </section>
 
     <section class="section wrap love-section">

@@ -7,6 +7,7 @@
 	<version>8.8.7</version>
 	<name>Java Home Application</name>
 	<url>http://maven.apache.org</url>
+
 	
 	<properties>
 		<docker.image.prefix>kammana</docker.image.prefix>
